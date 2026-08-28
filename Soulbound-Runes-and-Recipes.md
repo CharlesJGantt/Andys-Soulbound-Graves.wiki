@@ -28,6 +28,8 @@ The recipe unlocks after obtaining an **Amethyst Shard**.
 
 Materials: two Crying Obsidian, two Obsidian, four Amethyst Shards, and one Diamond.
 
+![Crafting Table recipe for Soulbound Rune I](https://raw.githubusercontent.com/CharlesJGantt/Andys-Soulbound-Graves/main/images/tier-1-recipe.png)
+
 ## Upgrade recipes
 
 Every upgrade uses the preceding tier in the center and eight identical materials around it.
@@ -39,6 +41,24 @@ Every upgrade uses the preceding tier in the center and eight identical material
 | Soulbound Rune IV | Soulbound Rune III | 8 Netherite Ingots |
 
 Each upgrade recipe unlocks when the preceding rune tier is obtained.
+
+### Soulbound Rune II
+
+Place Soulbound Rune I in the center and surround it with eight **Emeralds**.
+
+![Crafting Table recipe for Soulbound Rune II](https://raw.githubusercontent.com/CharlesJGantt/Andys-Soulbound-Graves/main/images/tier-2-recipe.png)
+
+### Soulbound Rune III
+
+Place Soulbound Rune II in the center and surround it with eight **Diamonds**.
+
+![Crafting Table recipe for Soulbound Rune III](https://raw.githubusercontent.com/CharlesJGantt/Andys-Soulbound-Graves/main/images/tier-3-recipe.png)
+
+### Soulbound Rune IV
+
+Place Soulbound Rune III in the center and surround it with eight **Netherite Ingots**.
+
+![Crafting Table recipe for Soulbound Rune IV](https://raw.githubusercontent.com/CharlesJGantt/Andys-Soulbound-Graves/main/images/tier-4-recipe.png)
 
 ## When a use is spent
 

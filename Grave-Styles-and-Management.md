@@ -53,6 +53,10 @@ The owner or an operator can crouch-interact with the tombstone to open the menu
 - **Remove Grave:** available only after possessions are recovered and the grave can be unlocked
 - **Cancel:** closes without changes
 
+![The protected Soulbound Grave management form showing the grave owner, death day, bound state, grave identity, information button, and disabled removal action.](https://raw.githubusercontent.com/CharlesJGantt/Andys-Soulbound-Graves/main/images/grave-management.jpg)
+
+_The owner or an operator can inspect a grave, but the removal action stays locked while possessions remain bound._
+
 Once an emptied grave is unlocked, the tombstone can be dismantled normally. Striking emptied, unlocked remains reduces them to five Bones.
 
 ## Post-recovery modes

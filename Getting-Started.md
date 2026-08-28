@@ -55,6 +55,10 @@ Use a backed-up test world with no other add-ons active. Carry several unmistaka
 - Excavating and using the compass restores armor, off-hand rune, and inventory
 - The rune lore shows one fewer use
 
+![An Overworld Soulbound Graves burial plot with a lantern-topped tombstone, flowers, coarse dirt, and a protected death-day sign](https://raw.githubusercontent.com/CharlesJGantt/Andys-Soulbound-Graves/main/images/overworld-gravesite.jpg)
+
+_A complete Overworld gravesite marks the burial plot and records the owner and Minecraft death day._
+
 After that succeeds, test multiplayer, water, timers, and Tier IV lava behavior separately.
 
 ## Pack-icon verification

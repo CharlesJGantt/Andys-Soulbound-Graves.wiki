@@ -29,6 +29,10 @@ Timer urgency is green above five minutes, amber within five minutes, and red wi
 
 The skeleton is intentionally buried. Return to the tombstone and dig through the coarse dirt covering the center burial line. The owner and operators may excavate the plot while the bound marker, sign, and grave data remain protected.
 
+![An excavated Soulbound grave showing the prone skeleton that securely holds the player's stored inventory.](https://raw.githubusercontent.com/CharlesJGantt/Andys-Soulbound-Graves/main/images/exposed-remains.jpg)
+
+_Dig through the grave plot to expose the prone skeleton—the remains are the protected inventory storage, not the tombstone._
+
 ## Restore the inventory
 
 1. Expose the skeleton enough to interact with it.

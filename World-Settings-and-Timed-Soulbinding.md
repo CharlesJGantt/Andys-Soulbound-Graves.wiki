@@ -4,6 +4,10 @@
 
 An operator must hold any Soulbound Rune in the main hand, crouch, and use it. This opens **Soulbound Graves — World Settings** without commands, cheats, or experimental pack-setting APIs.
 
+![The in-game Soulbound Graves world settings form, showing Timed Soulbinding, timer mode, post-recovery behavior, and memorial duration controls.](https://raw.githubusercontent.com/CharlesJGantt/Andys-Soulbound-Graves/main/images/world-settings.jpg)
+
+_Operators configure timers and post-recovery grave behavior through an in-game form—no commands or experimental pack settings required._
+
 ## Defaults
 
 | Setting | Default |

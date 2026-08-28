@@ -9,6 +9,10 @@ Official player guide for **Andy's Soulbound Graves**, a Minecraft Bedrock add-o
 **Graphics:** Standard and Vibrant Visuals/PBR  
 **Requirements:** Both linked packs; no cheats, commands, experiments, or dependencies
 
+![An in-game Soulbound Graves burial plot in the Overworld, with a lantern-topped tombstone, flowers, coarse dirt, and a protected death-day sign.](https://raw.githubusercontent.com/CharlesJGantt/Andys-Soulbound-Graves/main/images/overworld-gravesite.jpg)
+
+_A complete Overworld gravesite marks the burial plot and records the owner and Minecraft death day._
+
 ## What the add-on does
 
 - Adds four craftable Soulbound Rune tiers with limited or unlimited successful grave uses
