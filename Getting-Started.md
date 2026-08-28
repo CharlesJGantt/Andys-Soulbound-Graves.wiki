@@ -9,7 +9,7 @@
 
 ## Install on Windows or mobile
 
-1. Download `Andys_Soulbound_Graves_0.1.31.mcaddon` from an official project page.
+1. Download `Andys_Soulbound_Graves_0.1.36.mcaddon` from an official project page.
 2. Open or share the file to Minecraft Bedrock.
 3. Wait for both **Andy's Soulbound Graves [BP]** and **Andy's Soulbound Graves [RP]** to import.
 4. Create a world or edit an existing world.

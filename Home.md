@@ -4,7 +4,7 @@ Official player guide for **Andy's Soulbound Graves**, a Minecraft Bedrock add-o
 
 ![Andy's Soulbound Graves hero](https://raw.githubusercontent.com/CharlesJGantt/Andys-Soulbound-Graves/main/Andys-Soulbound-Graves-Hero-16x9-FINAL.png)
 
-**Current release:** 0.1.31  
+**Current release:** 0.1.36  
 **Minecraft:** Bedrock 26.30 or newer  
 **Graphics:** Standard and Vibrant Visuals/PBR  
 **Requirements:** Both linked packs; no cheats, commands, experiments, or dependencies
@@ -23,7 +23,9 @@ _A complete Overworld gravesite marks the burial plot and records the owner and 
 - Restores the inventory only after owner, compass, grave, and storage checks pass
 - Supports multiple unrecovered graves per player
 - Builds environment-aware markers on land, underwater, and—at Tier IV—in lava
-- Offers optional timers, expired-grave revival, memorial choices, recharge, and grave management
+- Forms graves on soul sand, soul soil, and other solid ground
+- Uses the rune's inventory icon as the held model
+- Offers optional timers, expired-grave revival, memorial choices, recharge, gear-menu settings, and grave management
 - Provides 24 tombstone styles with Standard and Vibrant Visuals support
 
 ## Quick start

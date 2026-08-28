@@ -23,7 +23,7 @@
 - Obtain the previous rune tier to unlock an upgrade.
 - Use a Crafting Table and match the shaped recipe exactly.
 - Tier I uses Crying Obsidian at top-left and bottom-right, Obsidian at top-right and bottom-left, four Amethyst Shards, and a center Diamond.
-- Confirm both packs are version 0.1.31 and remove old duplicates.
+- Confirm both packs are version 0.1.36 and remove old duplicates.
 
 ## Rune does not enter the off-hand
 

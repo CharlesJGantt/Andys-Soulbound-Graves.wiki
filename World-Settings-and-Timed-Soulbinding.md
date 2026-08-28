@@ -2,11 +2,16 @@
 
 ## Open the settings
 
-An operator must hold any Soulbound Rune in the main hand, crouch, and use it. This opens **Soulbound Graves — World Settings** without commands, cheats, or experimental pack-setting APIs.
+Configure **Soulbound Graves — World Settings** in either place:
+
+- World editor: Behavior Packs → Andy's Soulbound Graves → gear icon
+- In-game: an operator holds any Soulbound Rune in the main hand, crouches, and uses it
+
+Neither path requires commands, cheats, or experimental gameplay toggles. The gear menu is applied only when its own values change, so configuring a world before launch does not silently undo a live in-game operator change.
 
 ![The in-game Soulbound Graves world settings form, showing Timed Soulbinding, timer mode, post-recovery behavior, and memorial duration controls.](https://raw.githubusercontent.com/CharlesJGantt/Andys-Soulbound-Graves/main/images/world-settings.jpg)
 
-_Operators configure timers and post-recovery grave behavior through an in-game form—no commands or experimental pack settings required._
+_Operators configure timers and post-recovery grave behavior from the pack gear menu or an in-game form._
 
 ## Defaults
 
@@ -19,7 +24,7 @@ _Operators configure timers and post-recovery grave behavior through an in-game 
 | Recovery safety | Owner-bound |
 | Navigation | Recovery Compass guidance |
 
-The form records owner-recovery and coordinate-visibility preferences. Version 0.1.31 continues to enforce owner-bound recovery and compass-based navigation; retain those defaults for the initial release.
+The form records owner-recovery and coordinate-visibility preferences. Version 0.1.36 continues to enforce owner-bound recovery and compass-based navigation; retain those defaults.
 
 ## Timed Soulbinding
 

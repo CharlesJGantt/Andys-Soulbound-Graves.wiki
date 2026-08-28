@@ -49,7 +49,7 @@ The add-on uses ordinary flowers and an oak sign when placement permits.
 
 ### Nether
 
-Fungi or mushrooms replace flowers and a crimson sign replaces oak so the dressing fits the dimension and avoids flammable wood.
+Fungi or mushrooms replace flowers and a crimson sign replaces oak so the dressing fits the dimension and avoids flammable wood. Soul sand and soul soil are valid burial ground.
 
 ![A Nether Soulbound Graves marker with fungi, a Soul Lantern, and a nonflammable crimson sign](https://raw.githubusercontent.com/CharlesJGantt/Andys-Soulbound-Graves/main/images/nether-gravesite.jpg)
 
